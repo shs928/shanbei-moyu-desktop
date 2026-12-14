@@ -1,4 +1,4 @@
-# 摸鱼单词 · moyu-words
+# 摸鱼单词 · shanbei-moyu-desktop
 
 > 工作摸鱼时间也能背单词 —— 一个为「上班间隙」打造的扇贝单词桌面客户端。
 
@@ -19,7 +19,7 @@
 
 **方式一：下载现成的 exe（推荐）**
 
-到 [Releases](../../releases) 下载 `moyu-words.exe`，双击运行。唯一依赖是 WebView2 运行时（Windows 10 1803+ 一般自带，Win11 必有）。
+到 [Releases](../../releases) 下载 `shanbei-moyu-desktop.exe`，双击运行。唯一依赖是 WebView2 运行时（Windows 10 1803+ 一般自带，Win11 必有）。
 
 **方式二：从源码构建**
 
@@ -63,8 +63,8 @@ src-tauri/src/
 环境：Node 20+、Rust（MSVC 工具链）、VS Build Tools（C++ 工作负载 + Windows SDK）、WebView2。
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/moyu-words.git
-cd moyu-words
+git clone https://github.com/shs928/shanbei-moyu-desktop.git
+cd shanbei-moyu-desktop
 npm install
 ```
 
@@ -72,7 +72,7 @@ npm install
 
 ```bat
 dev.cmd        :: 开发模式（热重载 + devtools）
-build.cmd      :: release 构建 → src-tauri\target\release\moyu-words.exe
+build.cmd      :: release 构建 → src-tauri\target\release\shanbei-moyu-desktop.exe
 cargo-build.cmd :: 仅 cargo debug 构建
 ```
 

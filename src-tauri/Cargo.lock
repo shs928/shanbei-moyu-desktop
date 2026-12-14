@@ -2076,21 +2076,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "moyu-words"
-version = "1.0.0"
-dependencies = [
- "reqwest 0.12.28",
- "reqwest_cookie_store",
- "serde",
- "serde_json",
- "tauri",
- "tauri-build",
- "tauri-plugin-global-shortcut",
- "tauri-plugin-opener",
- "tokio",
-]
-
-[[package]]
 name = "muda"
 version = "0.22.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3218,6 +3203,21 @@ dependencies = [
  "cfg-if",
  "cpufeatures",
  "digest",
+]
+
+[[package]]
+name = "shanbei-moyu-desktop"
+version = "1.0.0"
+dependencies = [
+ "reqwest 0.12.28",
+ "reqwest_cookie_store",
+ "serde",
+ "serde_json",
+ "tauri",
+ "tauri-build",
+ "tauri-plugin-global-shortcut",
+ "tauri-plugin-opener",
+ "tokio",
 ]
 
 [[package]]

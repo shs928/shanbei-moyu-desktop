@@ -1,5 +1,5 @@
 {
-  "name": "moyu-words",
+  "name": "shanbei-moyu-desktop",
   "private": true,
   "version": "1.0.0",
   "description": "摸鱼单词 —— 工作摸鱼也能背单词的扇贝桌面客户端（Tauri 2 迷你词卡：托盘常驻 / 全局热键 / 老板键，进度同步回扇贝账号）",
@@ -7,7 +7,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_GITHUB_USERNAME/moyu-words.git"
+    "url": "https://github.com/shs928/shanbei-moyu-desktop.git"
   },
   "keywords": [
     "shanbay",

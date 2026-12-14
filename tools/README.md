@@ -15,7 +15,7 @@ node tools/probe3.mjs     "<cookie>"   # sync 基线 / learning_items 映射
 启动应用时开启远程调试口：
 
 ```bash
-WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS="--remote-debugging-port=9222" ./src-tauri/target/release/moyu-words.exe
+WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS="--remote-debugging-port=9222" ./src-tauri/target/release/shanbei-moyu-desktop.exe
 ```
 
 ```bash
