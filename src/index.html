@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>备忘录</title>
+    <script type="module" src="/main.js" defer></script>
+  </head>
+
+  <body>
+    <!-- 顶栏：拖拽区 + 窗口控制 -->
+    <header class="titlebar" data-tauri-drag-region>
+      <div class="titlebar-text" data-tauri-drag-region>备忘录</div>
+      <div class="titlebar-actions">
+        <button id="btn-topmost" class="tb-btn" title="窗口置顶">钉</button>
+        <button id="btn-hide" class="tb-btn" title="隐藏 (Esc / Alt+Shift+B)">—</button>
+      </div>
+    </header>
+
+    <!-- 登录视图 -->
+    <section id="view-login" class="view">
+      <div class="login-card">
+        <h2>登录扇贝（Cookie 导入）</h2>
+        <textarea id="input-cookie" rows="4"
+          placeholder="① 浏览器打开 web.shanbay.com 并登录&#10;② F12 → Network → 刷新页面&#10;③ 点任意 apiv3.shanbay.com 请求 → 复制请求头里 Cookie: 后面的整串&#10;④ 粘贴到此处（含 auth_token 和 csrftoken 两个词即可）"></textarea>
+        <button id="btn-cookie" class="primary">导入 Cookie 登录</button>
+
+        <div class="divider"><span>或 短信登录</span></div>
+        <div class="field">
+          <input id="input-phone" type="tel" placeholder="手机号" maxlength="11" />
+        </div>
+        <div class="field row">
+          <input id="input-code" type="text" placeholder="验证码" maxlength="6" />
+          <button id="btn-sms">发送验证码</button>
+        </div>
+        <button id="btn-login">登录</button>
+
+        <p id="login-msg" class="msg"></p>
+        <details class="hint">
+          <summary>短信发不出？</summary>
+          <p>扇贝登录接口带阿里云人机验证，桌面端无法通过，请使用上方 Cookie 导入（一次导入，长期有效）。</p>
+          <p style="margin-top:6px">Alt+Shift+B 显示/隐藏窗口（老板键） · Esc 快速隐藏 · 关闭最小化到托盘</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 学习视图 -->
+    <section id="view-study" class="view hidden">
+      <div class="study-header">
+        <span id="book-name">词书</span>
+        <span id="study-progress">0 / 0</span>
+      </div>
+      <div class="progress-track"><div id="progress-bar"></div></div>
+
+      <div id="card" class="card">
+        <div class="card-tag" id="card-tag">新词</div>
+        <div class="card-word" id="card-word">loading…</div>
+        <div class="card-pron" id="card-pron"></div>
+        <div class="card-def" id="card-def"></div>
+        <div class="card-example" id="card-example"></div>
+      </div>
+
+      <div class="answer-area">
+        <div id="phase-recall" class="phase">
+          <div class="hint-text">回想词义后揭示答案</div>
+          <button id="btn-reveal" class="primary big">显示答案 (Space)</button>
+        </div>
+        <div id="phase-answer" class="phase hidden">
+          <button id="btn-know" class="big ok">认识 (1)</button>
+          <button id="btn-dont" class="big no">不认识 (2)</button>
+          <button id="btn-spell" class="big alt">拼写 (3)</button>
+        </div>
+        <div id="phase-spell" class="phase hidden">
+          <input id="input-spell" type="text" placeholder="输入单词拼写，回车提交" autocomplete="off" />
+          <div class="hint-text">看释义默写单词 · 回车提交</div>
+        </div>
+      </div>
+
+      <div class="study-footer">
+        <span id="study-stat"></span>
+        <button id="btn-logout" class="link">退出登录</button>
+      </div>
+    </section>
+
+    <!-- 完成视图 -->
+    <section id="view-done" class="view hidden">
+      <div class="done-card">
+        <h2 id="done-title">今日完成 🎉</h2>
+        <p id="done-detail"></p>
+        <button id="btn-reload" class="primary">刷新任务</button>
+      </div>
+    </section>
+  </body>
+</html>

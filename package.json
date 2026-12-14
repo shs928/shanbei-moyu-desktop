@@ -1,0 +1,27 @@
+{
+  "name": "moyu-words",
+  "private": true,
+  "version": "1.0.0",
+  "description": "摸鱼单词 —— 工作摸鱼也能背单词的扇贝桌面客户端（Tauri 2 迷你词卡：托盘常驻 / 全局热键 / 老板键，进度同步回扇贝账号）",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_GITHUB_USERNAME/moyu-words.git"
+  },
+  "keywords": [
+    "shanbay",
+    "words",
+    "vocabulary",
+    "tauri",
+    "desktop",
+    "moyu"
+  ],
+  "scripts": {
+    "tauri": "tauri",
+    "test": "node tests/bays4_roundtrip.test.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}
